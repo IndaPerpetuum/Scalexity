@@ -1,0 +1,94 @@
+source_row,kingdom,phylum,genus,species,period,midpoint_Ma,volume_mm3,reported_log10_mm3
+2,Animalia,Chordata,Balaenoptera,musculus,Modern,0.0,190000000000.0,11.278753600952829
+3,Animalia,Arthropoda,Homarus,americanus,Neogene,11.515,6750000.0,6.829303772831025
+4,Animalia,Chordata,Carcharocles,megalodon,Neogene,11.515,18300000000.0,10.26
+5,Animalia,Mollusca,Crassostrea,titan,Neogene,11.515,13770000.000000019,7.1389339402569245
+6,Animalia,Arthropoda,Verrucoides,stenohedra,Paleogene,44.265,7826152.5,6.893548306286768
+7,Animalia,Chordata,Indricotherium,,Paleogene,44.265,13607000000.0,10.133762384787346
+8,Animalia,Mollusca,Campanile,cf. giganteum,Paleogene,44.265,12548796.47999999,7.098602075844264
+9,Animalia,Arthropoda,Megaxantho,zoque,Cretaceous,105.5,364543.77400000003,5.561749685370612
+10,Animalia,Chordata,Argentinosaurus,,Cretaceous,105.5,80000000000.0,10.903089986991944
+11,Animalia,Mollusca,Parapuzosia,seppenradensis,Cretaceous,105.5,2807454374.999998,9.448312707107407
+12,Animalia,Arthropoda,Eryon,arctiformis,Jurassic,172.55,512095.75,5.709351171539908
+13,Animalia,Chordata,Leedsichthys,problematicus,Jurassic,172.55,43341335166.4,10.78
+14,Animalia,Mollusca,Lytoceras,sp. indet.,Jurassic,172.55,771851249.9999964,8.887533611827035
+15,Animalia,Arthropoda,Protoclytiopsis,antiqua,Triassic,225.3,59582.0,4.7751150771668
+16,Animalia,Chordata,Shonisaurus,sikanniensis,Triassic,225.3,15950609218.81,10.28
+17,Animalia,Mollusca,Wallowaconcha,raylenea,Triassic,225.3,89999999.99999996,7.954242509439324
+18,Animalia,Arthropoda,Adelophphalmus,luceroensis,Permian,275.0,116887.21604999999,5.06776701498954
+19,Animalia,Chordata,Edestus,giganteus,Permian,275.0,1459331149.32,9.08
+20,Animalia,Mollusca,Shikamaia,akasakaensis,Permian,275.0,33749999.999999955,7.528273777167043
+21,Animalia,Arthropoda,Hibbertopterus,,Carboniferous,329.1,223027200.0,8.348357832059568
+22,Animalia,Chordata,Rhizodus,hibberti,Carboniferous,329.1,2182151874.2,9.28
+23,Animalia,Mollusca,Rayonnoceras,solidiforme,Carboniferous,329.1,493347668.8799993,8.693153080455748
+24,Animalia,Arthropoda,Jaekelopterus,rhenaniae,Devonian,387.6,312500000.0,8.494850021680094
+25,Animalia,Chordata,Dunkleosteus,,Devonian,387.6,4204864822.29,9.75
+26,Animalia,Mollusca,Manticoceras,sp. indet.,Devonian,387.6,45781199.99999993,7.66068717205517
+27,Animalia,Arthropoda,Pterygotus (Acutiramus),macropthalmus,Silurian,429.85,243340000.0,8.38621350371676
+28,Animalia,Chordata,Tolypelepis,,Silurian,429.85,364588.12,4.94
+29,Animalia,Mollusca,Michelinoceras,niagarense,Silurian,429.85,238920501.51287988,8.378253417694186
+30,Animalia,Arthropoda,Isotelus,rex,Ordovician,466.0,19595520.0,7.292156792699762
+31,Animalia,Chordata,Sacabambaspis,janvieri,Ordovician,466.0,380000.0,5.57978359661681
+32,Animalia,Mollusca,Gen. indet.,sp. indet.,Ordovician,466.0,6022362018.750008,9.77976685845337
+33,Animalia,Arthropoda,indet.,,Cambrian,515.15,250000000.0,8.397940008672037
+34,Animalia,Chordata,Yunnanozoon,lividum,Cambrian,515.15,1440.34,2.18
+35,Animalia,Mollusca,Eodiaphragmoceras,sp. indet.,Cambrian,515.15,42095.624999999905,4.624236961938032
+36,Animalia,,Namacalathus,hermanastes,Ediacaran,586.0,2787.639881285343,3.4452366691131275
+37,Monera,,Thiomargarita,namibiensis,Modern,0.0,0.22089323345553233,-0.6558175875144097
+38,Monera,,Type 2 microfossil,,Rhyacian,2175.0,1.2138796399330178e-05,-4.915824372819493
+39,Monera,,Siphonophycus,transvaalense,"Neoarchaean, 2516 Ma",2650.0,1.0305994700101314e-05,-4.986910085212548
+40,Monera,,Primaevifilum,septatum,Paleoarchean,3400.0,3.388441561392022e-06,-5.47
+41,Plantae,Pinophtya,Sequoiadendron,giganteum,Modern,0.0,4479626417184.813,12.651241797096299
+42,Plantae,Equisetophyta,Equisetum,sp.,Neogene,11.515,553000.0,5.742725131304698
+43,Plantae,Ginkgophyta,,,Neogene,11.515,3770000000.0,9.576341350205793
+44,Plantae,Pinophtya,Sequoia,,Neogene,11.515,272000000000.00003,11.4345689040342
+45,Plantae,Cycadophyta,Lepidozamia,hopeites,Paleogene,44.265,5090000000.0,9.706717782336758
+46,Plantae,Lycopodiophyta,Isoetes,spp,Paleogene,44.265,71300.0,4.853089529851865
+47,Plantae,Magnoliophyta,,,Paleogene,44.265,256000000000.0,11.40823996531185
+48,Plantae,Pinophtya,Sequoia,,Paleogene,44.265,272000000000.00003,11.4345689040342
+49,Plantae,Cycadophyta,Canchucycas or Sanchucycas,gigantea,Cretaceous,105.5,17700000000.0,10.247973266361807
+50,Plantae,Equisetophyta,Equisetites,sp.,Cretaceous,105.5,1160.0,3.0644579892269186
+51,Plantae,Ginkgophyta,,,Cretaceous,105.5,62100000000.0,10.79309160017658
+52,Plantae,Lycopodiophyta,Nathorstiana,,Cretaceous,105.5,4710.0,3.673020907128896
+53,Plantae,Magnoliophyta,,,Cretaceous,105.5,66400000000.0,10.822168079368018
+54,Plantae,Pinophtya,Araucarioxylon,,Cretaceous,105.5,17000000000.0,10.230448921378274
+55,Plantae,Cycadophyta,Nilssonia,tenuinervis,Jurassic,172.55,314000.0,5.496929648073215
+56,Plantae,Equisetophyta,Equisetum,columnare,Jurassic,172.55,9380000.0,6.972202838379064
+57,Plantae,Ginkgophyta,,,Jurassic,172.55,62100000000.0,10.79309160017658
+58,Plantae,Lycopodiophyta,Isoetites,rolandii,Jurassic,172.55,1060.0,3.0253058652647704
+59,Plantae,Pinophtya,Araucarioxylon,,Jurassic,172.55,17000000000.0,10.230448921378274
+60,Plantae,Cycadophyta,Leptocycas,gracilis,Triassic,225.3,7540000.0,6.877371345869774
+61,Plantae,Equisetophyta,Equisetites,arenaceus,Triassic,225.3,172000000.0,8.23552844690755
+62,Plantae,Lycopodiophyta,Pleuromeia,sternbergi,Triassic,225.3,15700000.0,7.195899652409234
+63,Plantae,Pinophtya,Araucarioxylon,arizonicum,Triassic,225.3,17000000000.0,10.230448921378274
+64,Plantae,Equisetophyta,Arthropitys,ezonata,Permian,275.0,710000.0,5.8512583487190755
+65,Plantae,Lycopodiophyta,Sigillaria,,Permian,275.0,8029999999.999999,9.90471554527868
+66,Plantae,Pinophtya,Utrechia,,Permian,275.0,7620000.0,6.8819549713396
+67,Plantae,Equisetophyta,Calamites,spp,Carboniferous,329.1,5650000000.0,9.752048447819439
+68,Plantae,Lycopodiophyta,Sigillaria,,Carboniferous,329.1,8029999999.999999,9.90471554527868
+69,Plantae,Pteridophyta,Psaronius,,Carboniferous,329.1,195000000.0,8.290034611362518
+70,Plantae,Equisetophyta,Pseudobornia,ursina,Devonian,387.6,5650000000.0,9.752048447819439
+71,Plantae,Lycopodiophyta,Leptophloeum,rhombicum,Devonian,387.6,3140000000.0,9.496929648073214
+72,Plantae,Pinophtya,Archaeopteris,,Devonian,387.6,7130000000.0,9.853089529851866
+73,Plantae,Pteridophyta,Sawdonia,ornata,Devonian,387.6,17600.0,4.2455126678141495
+74,Plantae,Lycopodiophyta,Baragwanathia,lonifolia,Silurian,429.85,61000.0,4.785329835010767
+75,Plantae,Pteridophyta,Cooksonia,,Silurian,429.85,8040.0,3.905256048748451
+76,Protoctista,Sarcodina,Stannophyllum,sp.,Modern,0.0,490000.0,5.690196080028514
+77,Protoctista,Sarcomastigophora,Bathysiphon,kattoi,Neogene,11.515,90.47786842338603,1.9565423604533647
+78,Protoctista,Sarcomastigophora,Nummulites,exponens,Paleogene,44.265,42286.38370995704,4.6262005462969595
+79,Protoctista,Sarcomastigophora,Loftusia,elongata,Cretaceous,105.5,67283.4898619326,4.82790850937239
+80,Protoctista,Sarcomastigophora,Spiraloconulus,giganteus,Jurassic,172.55,115.8116715819341,2.063752330101233
+81,Protoctista,Sarcomastigophora,Bathysiphon,mackayi,Triassic,225.3,179.07863523625215,2.25304377595251
+82,Protoctista,Sarcomastigophora,Parafusulina,spp.,Permian,275.0,10707.071362209614,4.029670697240614
+83,Protoctista,Sarcomastigophora,Wedekindellina,cf. W. cabezasensis,Carboniferous,329.1,7.566002307395417,0.8788664694030568
+84,Protoctista,Sarcomastigophora,Weikkoella,sphaerica,Devonian,387.6,0.6713431458627946,-0.17305544069234932
+85,Protoctista,Sarcomastigophora,Bathysiphon,gigantea,Silurian,429.85,2.0106192982974673,0.30332984667802093
+86,Protoctista,Sarcomastigophora,Kerionammina,favus,Ordovician,466.0,0.9061704245853058,-0.04279011634465749
+87,Protoctista,,Tawuia,dalaensis,Cryogenian,740.0,20943.951023931953,4.321058613638453
+88,Protoctista,,Tawuia,dalaensis,Tonian,925.0,8.019962445839143,0.9041723346678271
+89,Protoctista,,Grypania,spiralis,Stenian,1100.0,1570.7963267948965,3.1961198770301524
+90,Protoctista,,Grypania,spiralis,Ectasian,1300.0,79.57444752032707,1.9007736320281177
+91,Protoctista,,Horodyskia,moniliformis,Calymmian,1500.0,2446.320500238528,3.3885133547307995
+92,Protoctista,,Tawuia,,Statherian,1700.0,5895.334362291957,3.770508441760257
+93,Protoctista,,Grypania,sp. (thin form),Orosirian,1925.0,85.52985999398213,1.9321177611219464
+94,Vendobionta,,Dickinsonia,rex,Ediacaran,586.0,1295906.9696057895,6.1125738255800774
